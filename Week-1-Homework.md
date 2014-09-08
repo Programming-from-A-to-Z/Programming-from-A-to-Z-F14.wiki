@@ -1,0 +1,21 @@
+### Guidelines
+1. Post a link to documentation of your assignment.  This could be a version of your work that runs online or a blog post with written / visual description of your work.
+4. Place a **copy** of your code in our class' shared dropbox folder. (Look for it in email.)  This is so that we can run or debug in class if necessary.
+
+## Week 1
+* SET UP:
+   * [Sign up for the class google group](https://groups.google.com/a/nyu.edu/forum/#!forum/a2z-group/)
+   - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
+   - Accept invite to share Dropbox folder.
+* READ / WATCH:
+* [Watch](https://www.youtube.com/watch?v=PGsQwAu3PzU) or [read](http://secretlifeofpronouns.com/book.php) The Secret Life of Pronouns.
+
+* DO: 
+    * Develop a program that "writes" or "reads" (or both) text, i.e. generate your own text from a source text (or via some other generative method) or create your own method for analyzing the statistical properties (or, dare I say, meaning) of an input text.  You can use node to process a text file or you can get user input in a browser.  Feel free to play around with visual ideas for displaying text with p5.js.
+
+* ASK QUESTIONS: If you are struggling with something, write about it below and it will help me organize material for class. (Name optional.) 
+
+### Questions | [Examples](https://github.com/ITPNYU/ICM-2014/wiki/Examples-Questions)
+
+### Add Your Homework
+* Your Name -- [your work](http://linktoyourwork.com) -- any comments about your work
