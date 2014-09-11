@@ -10,8 +10,8 @@
    * [Watch](https://www.youtube.com/watch?v=PGsQwAu3PzU) or [read](http://secretlifeofpronouns.com/book.php) The Secret Life of Pronouns.
    * Develop a program that "writes" or "reads" (or both) text, i.e. generate your own text from a source text (or via some other generative method) or create your own method for analyzing the statistical properties (or, dare I say, meaning) of an input text.  You can use node to process a text file or you can get user input in a browser.  Feel free to play around with visual ideas for displaying text with p5.js.
 
-If you are struggling with something, write about it below and it will help me organize material for class. (Name optional.) 
 ### Questions
+If you are struggling with something, write about it below and it will help me organize material for class. (Name optional.) 
 * your question here
 
 ### Add Your Homework
