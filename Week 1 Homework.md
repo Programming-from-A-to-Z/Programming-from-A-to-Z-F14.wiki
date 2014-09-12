@@ -23,7 +23,7 @@ If you are struggling with something, write about it below and it will help me o
 * Diana -- 
 * Alejandra --
 * Karen --
-* Moon --
+* Moon -- didn't do code. prepared a short presentation.. [link] (http://moonjunghyun.com/work/research/)
 * Karam -- 
 * Kate --[Kate] (http://www.katevisuth.net/category/programming-from-a-z/)
 * Neva -- [Jacque] (https://www.dropbox.com/home/a2z_2014/week1/neva)
