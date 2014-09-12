@@ -26,7 +26,7 @@ If you are struggling with something, write about it below and it will help me o
 * Moon --
 * Karam -- 
 * Kate --
-* Nevena --
+* Neva -- [Jacque] (https://www.dropbox.com/home/a2z_2014/week1/neva)
 * Qingyuan --
 * Sharang --
 * Sharon -- 
