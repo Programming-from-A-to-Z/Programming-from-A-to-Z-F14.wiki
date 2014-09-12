@@ -20,7 +20,6 @@ If you are struggling with something, write about it below and it will help me o
 * Ben -- 
 * Billy --
 * Clara -- 
-* Danqing -- 
 * Diana -- 
 * Alejandra --
 * Karen --
