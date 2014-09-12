@@ -25,7 +25,7 @@ If you are struggling with something, write about it below and it will help me o
 * Karen --
 * Moon --
 * Karam -- 
-* Kate --
+* Kate --[Kate] (http://www.katevisuth.net/category/programming-from-a-z/)
 * Neva -- [Jacque] (https://www.dropbox.com/home/a2z_2014/week1/neva)
 * Qingyuan --
 * Sharang --
