@@ -3,12 +3,13 @@
 4. Place a **copy** of your code in our class' shared dropbox folder. (Look for it in email.)  This is so that we can run or debug in class if necessary.
 
 ## Week 1
-   * [Sign up for the class google group](https://groups.google.com/a/nyu.edu/forum/#!forum/a2z-group/)
-   * Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
-   * Accept invite to share Dropbox folder.
-   * Complete this [Bottle Exercise](http://secretlifeofpronouns.com/exercise/Bottle/).  Write about your results on your blog post with your assignment below.
-   * [Watch](https://www.youtube.com/watch?v=PGsQwAu3PzU) or [read](http://secretlifeofpronouns.com/book.php) The Secret Life of Pronouns.
-   * Develop a program that "writes" or "reads" (or both) text, i.e. generate your own text from a source text (or via some other generative method) or create your own method for analyzing the statistical properties (or, dare I say, meaning) of an input text.  You can use node to process a text file or you can get user input in a browser.  Feel free to play around with visual ideas for displaying text with p5.js.
+*  Practice Regular Expressions!  If you are stuck for an idea, here are some suggestions:
+    * Take your code from week 1, expand and rework it using Regular Expressions.
+    * Taking inspiration from the [Pirate Translator](http://www.apple.com/downloads/dashboard/calculate_convert/piratetranslator.html), re-imagine a text using regex search and replace.
+    * Create a program that performs [Mac Low's Diastic reading of a text](http://www.eskimo.com/~rstarr/poormfa/explaindiastic.html)
+    * Write a regular expression that matches any e-mail address.
+    * Take that regular expression and do a search and replace so that any e-mail address is made into a &#8220;mailto:&#8221; link.
+    * Create an example that reads an HTML page and removes any markup and leaves only the raw content.
 
 ### Questions
 If you are struggling with something, write about it below and it will help me organize material for class. (Name optional.) 
@@ -26,10 +27,9 @@ If you are struggling with something, write about it below and it will help me o
 * Moon --
 * Karam -- 
 * Kate --
-* Neva -- [Jacque] (https://www.dropbox.com/home/a2z_2014/week1/neva)
+* Neva --
 * Qingyuan --
 * Sharang --
 * Sharon -- 
 * Susanne -- 
 * Woonyung --
-* Sagar -- [Phyllotaxis] (https://github.com/sagar-sm/az/tree/master/Week1%20-%20Phyllotaxis)
