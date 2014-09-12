@@ -25,7 +25,7 @@ If you are struggling with something, write about it below and it will help me o
 * Karen --
 * Moon -- didn't do code, prepared a short presentation.. [link] (http://moonjunghyun.com/work/research/)
 * Karam -- 
-* Kate --[Bottle Exercise] (http://www.katevisuth.net/category/programming-from-a-z/) [GitHub] (https://github.com/katevisuth/ProgrammingFromA-Z)
+* Kate --[Bottle Exercise] (http://www.katevisuth.net/category/programming-from-a-z/) || [GitHub] (https://github.com/katevisuth/ProgrammingFromA-Z)
 * Neva -- [Jacque] (https://www.dropbox.com/home/a2z_2014/week1/neva)
 * Qingyuan --
 * Sharang --
