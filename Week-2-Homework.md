@@ -10,7 +10,9 @@
     * Write a regular expression that matches any e-mail address.
     * Take that regular expression and do a search and replace so that any e-mail address is made into a &#8220;mailto:&#8221; link.
     * Create an example that reads an HTML page and removes any markup and leaves only the raw content.
-    * [Add a link below](#add-your-homework).
+    * Adapt the [regex tester](https://github.com/shiffman/Programming-from-A-to-Z-F14/tree/master/week2_regex/regex_p5/regex_tester) to be a search/replace tester.
+    * Create a regex that matches only code comments in code.    
+* [Add a link below](#add-your-homework).
 
 ## Questions
 If you are struggling with something, write about it below and it will help me organize material for class. (Name optional.) 
