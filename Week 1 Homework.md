@@ -16,8 +16,6 @@ If you are struggling with something, write about it below and it will help me o
 
 ### Add Your Homework
 * Your Name -- [your work](http://linktoyourwork.com) -- any comments about your work
-
-### Week 1
 * Ben -- 
 * Billy --
 * Clara -- 
