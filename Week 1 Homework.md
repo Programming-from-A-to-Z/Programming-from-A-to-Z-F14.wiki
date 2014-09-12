@@ -16,3 +16,19 @@ If you are struggling with something, write about it below and it will help me o
 
 ### Add Your Homework
 * Your Name -- [your work](http://linktoyourwork.com) -- any comments about your work
+* Ben -- 
+* Billy --
+* Clara -- 
+* Danqing -- 
+* Diana -- 
+* Alejandra --
+* Karen --
+* Moon --
+* Karam -- 
+* Kate --
+* Nevena --
+* Qingyuan --
+* Sharang --
+* Sharon -- 
+* Susanne -- 
+* Woonyung --
