@@ -18,7 +18,7 @@ If you are struggling with something, write about it below and it will help me o
 ## Add Your Homework
 * Your Name -- [your work](http://linktoyourwork.com) -- any comments about your work
 * Ben -- 
-* Billy --
+* Billy -- [blog] (http://ddaanngg.com/category/itp-nyu/programming-from-a-to-z/)
 * Clara -- 
 * Diana -- 
 * Alejandra --
