@@ -1,8 +1,8 @@
-### Guidelines
+## Guidelines
 1. Post a link to documentation of your assignment.  This could be a version of your work that runs online or a blog post with written / visual description of your work.
 4. Place a **copy** of your code in our class' shared dropbox folder. (Look for it in email.)  This is so that we can run or debug in class if necessary.
 
-### Assignment
+## Assignment
 *  Practice Regular Expressions!  If you are stuck for an idea, here are some suggestions:
     * Take your code from week 1, expand and rework it using Regular Expressions.
     * Taking inspiration from the [Pirate Translator](http://www.apple.com/downloads/dashboard/calculate_convert/piratetranslator.html), re-imagine a text using regex search and replace.
@@ -10,12 +10,13 @@
     * Write a regular expression that matches any e-mail address.
     * Take that regular expression and do a search and replace so that any e-mail address is made into a &#8220;mailto:&#8221; link.
     * Create an example that reads an HTML page and removes any markup and leaves only the raw content.
+    * [Add a link below](#add-your-homework).
 
-### Questions
+## Questions
 If you are struggling with something, write about it below and it will help me organize material for class. (Name optional.) 
 * your question here
 
-### Add Your Homework
+## Add Your Homework
 * Your Name -- [your work](http://linktoyourwork.com) -- any comments about your work
 * Ben -- 
 * Billy --
