@@ -2,7 +2,7 @@
 1. Post a link to documentation of your assignment.  This could be a version of your work that runs online or a blog post with written / visual description of your work.
 4. Place a **copy** of your code in our class' shared dropbox folder. (Look for it in email.)  This is so that we can run or debug in class if necessary.
 
-## Week 1
+### Assignment
 *  Practice Regular Expressions!  If you are stuck for an idea, here are some suggestions:
     * Take your code from week 1, expand and rework it using Regular Expressions.
     * Taking inspiration from the [Pirate Translator](http://www.apple.com/downloads/dashboard/calculate_convert/piratetranslator.html), re-imagine a text using regex search and replace.
