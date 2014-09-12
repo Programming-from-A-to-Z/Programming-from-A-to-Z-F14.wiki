@@ -9,7 +9,7 @@
    * Complete this [Bottle Exercise](http://secretlifeofpronouns.com/exercise/Bottle/).  Write about your results on your blog post with your assignment below.
    * [Watch](https://www.youtube.com/watch?v=PGsQwAu3PzU) or [read](http://secretlifeofpronouns.com/book.php) The Secret Life of Pronouns.
    * Develop a program that "writes" or "reads" (or both) text, i.e. generate your own text from a source text (or via some other generative method) or create your own method for analyzing the statistical properties (or, dare I say, meaning) of an input text.  You can use node to process a text file or you can get user input in a browser.  Feel free to play around with visual ideas for displaying text with p5.js.
-   * Add a link below.
+   * [Add a link below](#add-your-homework).
 
 ## Questions
 If you are struggling with something, write about it below and it will help me organize material for class. (Name optional.) 
