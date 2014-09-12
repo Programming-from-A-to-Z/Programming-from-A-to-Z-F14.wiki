@@ -30,6 +30,6 @@ If you are struggling with something, write about it below and it will help me o
 * Qingyuan --
 * Sharang --
 * Sharon -- 
-* Susanne -- 
+* Susanne -- ["Robber language"] (http://www.forchheimer.se/susanne/ITP/?cat=16)
 * Woonyung --
 * Sagar -- [Phyllotaxis] (https://github.com/sagar-sm/az/tree/master/Week1%20-%20Phyllotaxis)
