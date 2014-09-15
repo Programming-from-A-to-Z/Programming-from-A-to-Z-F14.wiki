@@ -36,3 +36,4 @@ If you are struggling with something, write about it below and it will help me o
 * Sharon -- 
 * Susanne -- 
 * Woonyung --
+* Claire -- 
