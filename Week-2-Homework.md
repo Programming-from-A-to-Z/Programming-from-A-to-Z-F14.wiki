@@ -36,5 +36,5 @@ If you are struggling with something, write about it below and it will help me o
 * Sharon -- 
 * Susanne -- 
 * Woonyung --
-* Claire -- [github of week 2 homework](https://github.com/CleezyITP/Programming-A-Z/tree/master/Assignment_2)[github of updated homework from week 1](https://github.com/CleezyITP/Programming-A-Z/tree/master/Assignment%201)
+* Claire -- [github of week 2 homework](https://github.com/CleezyITP/Programming-A-Z/tree/master/Assignment_2), [github of updated homework from week 1](https://github.com/CleezyITP/Programming-A-Z/tree/master/Assignment%201)
 
