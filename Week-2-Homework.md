@@ -28,7 +28,7 @@ If you are struggling with something, write about it below and it will help me o
 * Alejandra --
 * Karen --
 * Moon --
-* Karam -- (Blog)[http://www.byunnnn.com/paz-000002-regex-replace-and-shakespeare-part2/]|
+* Karam -- [Blog](http://www.byunnnn.com/paz-000002-regex-replace-and-shakespeare-part2/)|[Github](https://github.com/crzikrn/A-Z/tree/master/9_18)
 * Kate --
 * Neva --
 * Luna --
