@@ -21,7 +21,7 @@ If you are struggling with something, write about it below and it will help me o
 ## Add Your Homework
 * Your Name -- [your work](http://linktoyourwork.com) -- any comments about your work
 * Ben -- 
-* Billy --
+* Billy -- [Blog Post] (http://ddaanngg.com/2014/09/18/a2z_wk-02/)
 * Clara -- 
 * Danqing -- [Blog Post] (http://www.wangdanqing.com/?p=680)
 * Diana -- 
@@ -37,4 +37,3 @@ If you are struggling with something, write about it below and it will help me o
 * Susanne -- 
 * Woonyung --[Blog Post + Links](http://www.woonyungchoi.com/itpblog/?p=821)
 * Claire -- [github of week 2 homework](https://github.com/CleezyITP/Programming-A-Z/tree/master/Assignment_2), [github of updated homework from week 1](https://github.com/CleezyITP/Programming-A-Z/tree/master/Assignment%201)
-
