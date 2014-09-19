@@ -23,7 +23,7 @@ If you are struggling with something, write about it below and it will help me o
 * Ben -- 
 * Billy --
 * Clara -- 
-* Danqing -- 
+* Danqing -- http://www.wangdanqing.com/?p=680
 * Diana -- 
 * Alejandra --
 * Karen --
