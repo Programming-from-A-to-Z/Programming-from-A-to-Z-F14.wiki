@@ -3,15 +3,12 @@
 4. Place a **copy** of your code in our class' shared dropbox folder. (Look for it in email.)  This is so that we can run or debug in class if necessary.
 
 ## Assignment
-*  Practice Regular Expressions!  If you are stuck for an idea, here are some suggestions:
-    * Take your code from week 1, expand and rework it using Regular Expressions.
-    * Taking inspiration from the [Pirate Translator](http://www.apple.com/downloads/dashboard/calculate_convert/piratetranslator.html), re-imagine a text using regex search and replace.
-    * Create a program that performs [Mac Low's Diastic reading of a text](http://www.eskimo.com/~rstarr/poormfa/explaindiastic.html)
-    * Write a regular expression that matches any e-mail address.
-    * Take that regular expression and do a search and replace so that any e-mail address is made into a &#8220;mailto:&#8221; link.
-    * Create an example that reads an HTML page and removes any markup and leaves only the raw content.
-    * Adapt the [regex tester](https://github.com/shiffman/Programming-from-A-to-Z-F14/blob/master/week2_regex/regex_p5/04_regex_tester/sketch.js) to be a search/replace tester.
-    * Create a regex that matches only code comments in code.    
+*  Experiment with text analysis.  Here are some ideas if you are feeling stuck.
+  * Visualize the results of a concordance using canvas (or some other means).
+  * Expand the information the concordance holds so that it keeps track of word positions (i.e. not only how many times do the words appear in the source text, but where do they appear each time.)
+  * Implement some of the ideas specific to spam filtering to the bayesian classification exmple.
+  * In James W. Pennebaker's book [The Secret Life of Pronouns](http://secretlifeofpronouns.com/), Pennebaker describes his research into how the frequency of words that have little to no meaning on their own (I, you, they, a, an, the, etc.) are a window into the emotional state or personality of an author or speaker.  For example, heavy use of the pronoun “I” is an indicator of “depression, stress or insecurity”.  Create a page sketch that analyzes the use of pronouns.  For more, visit [analyzewords.com](http://www.analyzewords.com/">http://www.analyzewords.com).
+  * Use the ideas to find similarities between people. For example, if you look at all the e-mails on the ITP student list, can you determine who is similar? Consider using properties in addition to word count, such as time of e-mails, length of e-mails, etc.  
 * [Add a link below](#add-your-homework).
 
 ## Questions
