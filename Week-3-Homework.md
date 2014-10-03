@@ -25,7 +25,7 @@ If you are struggling with something, write about it below and it will help me o
 * Alejandra --
 * Karen --
 * Moon --
-* Karam --
+* Karam -- [Site](http://byunnnn.com/a_z/week3/index.html) | Blog | GitHub
 * Kate --
 * Neva --
 * Luna --
