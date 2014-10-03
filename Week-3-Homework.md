@@ -33,6 +33,6 @@ If you are struggling with something, write about it below and it will help me o
 * Sharon --
 * Susanne -- 
 * Woonyung --[textAnalysis w/Claire](https://github.com/CleezyITP/Text_Analysis/tree/master/TextAnalysis_v1)
-* Claire --[textAnalysis w/Woonyung](https://github.com/CleezyITP/Text_Analysis/tree/master/TextAnalysis_v1)
+* Claire --[git:textAnalysis w/Woonyung](https://github.com/CleezyITP/Text_Analysis/tree/master/TextAnalysis_v1)[blerg](https://ckvitp.wordpress.com/wp-admin/post.php?post=413&action=edit&message=1)
 * Jinyi --
 * Sagar --
