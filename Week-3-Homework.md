@@ -32,7 +32,7 @@ If you are struggling with something, write about it below and it will help me o
 * Sharang --
 * Sharon --
 * Susanne -- 
-* Woonyung --
-* Claire --
+* Woonyung --[textAnalysis w/Claire](https://github.com/CleezyITP/Text_Analysis/tree/master/TextAnalysis_v1)
+* Claire --[textAnalysis w/Woonyung](https://github.com/CleezyITP/Text_Analysis/tree/master/TextAnalysis_v1)
 * Jinyi --
 * Sagar --
