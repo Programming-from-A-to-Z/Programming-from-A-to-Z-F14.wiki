@@ -25,7 +25,7 @@ If you are struggling with something, write about it below and it will help me o
 * Alejandra --
 * Karen --
 * Moon --
-* Karam -- [Site](http://byunnnn.com/a_z/week3/index.html) | Blog | GitHub
+* Karam -- [Site](http://byunnnn.com/a_z/week3/index.html) | [Blog](http://www.byunnnn.com/paz-000003-concordance-of-words-between-2-30-appearances-from-hamlet/) | GitHub
 * Kate --
 * Neva --
 * Luna --
