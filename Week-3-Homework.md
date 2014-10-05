@@ -31,7 +31,7 @@ If you are struggling with something, write about it below and it will help me o
 * Luna --
 * Sharang --
 * Sharon --
-* Susanne -- 
+* Susanne -- [Blog Post - Lost in (Google) Translation] (http://www.forchheimer.se/susanne/ITP/?p=463)
 * Woonyung --[textAnalysis w/Claire](https://github.com/CleezyITP/Text_Analysis/tree/master/TextAnalysis_v1)
 * Claire --[ git:textAnalysis w/Woonyung](https://github.com/CleezyITP/Text_Analysis/tree/master/TextAnalysis_v1) ||    [blergpost](http://ckvitp.wordpress.com/programming-a-z/)
 * Jinyi --
