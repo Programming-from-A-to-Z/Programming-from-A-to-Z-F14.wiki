@@ -32,7 +32,7 @@ If you are struggling with something, write about it below and it will help me o
 * Kate --
 * Neva -- [dropbox] (https://www.dropbox.com/home/a2z_2014/week2_homework/neva)
 * Luna --
-* Sharang --
+* Sharang --["Jabberwocky"](http://astrolingus.github.io/Coursework/Jabberwocky.html)
 * Sharon -- [Blog Post] (http://itp.unoseistres.com/?p=864)
 * Susanne -- [Blog Post] (http://www.forchheimer.se/susanne/ITP/?p=441)
 * Woonyung --[Blog Post + Links](http://www.woonyungchoi.com/itpblog/?p=821)
