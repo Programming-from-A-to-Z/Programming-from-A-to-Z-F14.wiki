@@ -29,7 +29,7 @@ If you are struggling with something, write about it below and it will help me o
 * Kate --[Bottle Exercise] (http://www.katevisuth.net/category/programming-from-a-z/)
 * Neva -- [Jacque] (https://www.dropbox.com/home/a2z_2014/week1/neva)
 * Qingyuan --
-* Sharang --
+* Sharang --["Jabberwocky"](http://astrolingus.github.io/Coursework/Jabberwocky.html)
 * Sharon -- ["Parsing with Node"] (http://itp.unoseistres.com/?p=788)
 * Susanne -- ["Robber language"] (http://www.forchheimer.se/susanne/ITP/?cat=16)
 * Woonyung -- [Word Counter](http://www.woonyungchoi.com/itpblog/?p=793)
