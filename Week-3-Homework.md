@@ -32,7 +32,7 @@ If you are struggling with something, write about it below and it will help me o
 * Sharang --["Letter Counter"](http://astrolingus.github.io/Coursework/LetterCounter.html)
 * Sharon --
 * Susanne -- [Blog Post - Lost in (Google) Translation] (http://www.forchheimer.se/susanne/ITP/?p=463)
-* Woonyung --[textAnalysis w/Claire](https://github.com/CleezyITP/Text_Analysis/tree/master/TextAnalysis_v1)
+* Woonyung --[textAnalysis w/Claire](http://www.woonyungchoi.com/itpblog/?p=878)
 * Claire --[ git:textAnalysis w/Woonyung](https://github.com/CleezyITP/Text_Analysis/tree/master/TextAnalysis_v1) ||    [blergpost](http://ckvitp.wordpress.com/programming-a-z/)
 * Jinyi --
 * Sagar --
