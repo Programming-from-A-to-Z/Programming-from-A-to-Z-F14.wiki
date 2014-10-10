@@ -27,7 +27,7 @@ If you are struggling with something, write about it below and it will help me o
 * Alejandra --
 * Karen --
 * Moon --
-* Karam -- 
+* Karam -- [Blog](http://www.byunnnn.com/paz-000004-markov-shakespeare-and-the-master-of-a-death/) | [Site](http://www.byunnnn.com/a_z/week4/index.html#) | [GitHub](https://github.com/crzikrn/A-Z/tree/master/HW4_markov_shakes_dialogue)
 * Kate --
 * Neva --
 * Luna --
