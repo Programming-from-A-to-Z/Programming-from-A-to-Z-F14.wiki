@@ -35,6 +35,6 @@ If you are struggling with something, write about it below and it will help me o
 * Sharon --
 * Susanne -- 
 * Woonyung --
-* Claire --
+* Claire -- [Github](https://github.com/CleezyITP/Programming-A-Z-Assignments/tree/master/Assignment%204_markymark)
 * Jinyi --
 * Sagar --
