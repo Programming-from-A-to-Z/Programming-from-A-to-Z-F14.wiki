@@ -35,6 +35,6 @@ If you are struggling with something, write about it below and it will help me o
 * Sharon --
 * Susanne -- 
 * Woonyung --
-* Claire -- [site!](http://cleezyitp.github.io/DenominationSelector/#)|| [Github](https://github.com/CleezyITP/Programming-A-Z-Assignments/tree/master/Assignment%204_markymark)
+* Claire -- [Site!](http://cleezyitp.github.io/DenominationSelector/#)  || [Github](https://github.com/CleezyITP/Programming-A-Z-Assignments/tree/master/Assignment%204_markymark)
 * Jinyi --
 * Sagar --
