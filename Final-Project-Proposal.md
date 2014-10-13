@@ -1,0 +1,11 @@
+Your final project is a two week assignment to be completed in two stages (proposal and implementation). Proposals presentations will be this Friday, October 17. Plan for about 3 minutes of presentation and 3 minutes of feedback. Final project presentations will be Thursday, Oct 30.
+
+The final project should be a creative project that builds off of or is inspired by the concepts we've covered this semester. You should feel free to think non-traditionally, final projects do not need to be screen-based or even involve programming. You don't need to use p5.js. You don't need to use JS either. You may work together.
+
+Link below to your final project proposal. It's up to you to best present your idea, but at a minimum you should include:
+
+* Title and short description
+* Concept sketch (running code)
+* Visual documentation -- drawings, videos, images, code sketches, etc
+* Links to references, inspiration and source material
+* Questions for the class, unresolved aspects
