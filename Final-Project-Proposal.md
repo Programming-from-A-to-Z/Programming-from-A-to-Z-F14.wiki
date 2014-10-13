@@ -9,3 +9,26 @@ Link below to your final project proposal. It's up to you to best present your i
 * Visual documentation -- drawings, videos, images, code sketches, etc
 * Links to references, inspiration and source material
 * Questions for the class, unresolved aspects
+
+
+## Add Your Proposal
+* Your Name -- [your work](http://linktoyourwork.com) -- any comments about your work
+* Ben -- 
+* Billy --
+* Clara -- 
+* Danqing -- 
+* Diana -- 
+* Alejandra --
+* Karen --
+* Moon --
+* Karam -- 
+* Kate --
+* Neva --
+* Luna --
+* Sharang --
+* Sharon --
+* Susanne -- 
+* Woonyung --
+* Claire --
+* Jinyi --
+* Sagar --
