@@ -32,7 +32,7 @@ If you are struggling with something, write about it below and it will help me o
 * Neva --
 * Luna --
 * Sharang --
-* Sharon --
+* Sharon --[Blog](http://itp.unoseistres.com/?p=960) <==I need to research a RITA like library for Spanish and English languages 
 * Susanne -- 
 * Woonyung --
 * Claire -- [Site!](http://cleezyitp.github.io/DenominationSelector/#)  || [Github](https://github.com/CleezyITP/Programming-A-Z-Assignments/tree/master/Assignment%204_markymark)
