@@ -37,5 +37,5 @@ If you are struggling with something, write about it below and it will help me o
 * Susanne -- [Blog Post] (http://www.forchheimer.se/susanne/ITP/?p=441)
 * Woonyung --[Blog Post + Links](http://www.woonyungchoi.com/itpblog/?p=821)
 * Claire -- [github of week 2 homework](https://github.com/CleezyITP/Programming-A-Z/tree/master/Assignment_2), [github of updated homework from week 1](https://github.com/CleezyITP/Programming-A-Z/tree/master/Assignment%201)
-* Jinyi -- 
+* Jinyi -- [site] (http://ginnyfu.com/itpHW/aToZ/homework2/) | detects email address, however bug exists
 * Sagar -- 
