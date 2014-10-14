@@ -36,5 +36,5 @@ If you are struggling with something, write about it below and it will help me o
 * Susanne -- 
 * Woonyung --
 * Claire -- [Site!](http://cleezyitp.github.io/DenominationSelector/#)  || [Github](https://github.com/CleezyITP/Programming-A-Z-Assignments/tree/master/Assignment%204_markymark)
-* Jinyi --
+* Jinyi --[Site!](http://ginnyfu.com/itpHW/aToZ/homework4/)  || really simple version by putting Simpsons quote
 * Sagar --
