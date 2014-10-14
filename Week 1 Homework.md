@@ -35,3 +35,4 @@ If you are struggling with something, write about it below and it will help me o
 * Woonyung -- [Word Counter](http://www.woonyungchoi.com/itpblog/?p=793)
 * Sagar -- [Phyllotaxis] (https://github.com/sagar-sm/az/tree/master/Week1%20-%20Phyllotaxis)
 * Claire -- [JS homework] (https://github.com/CleezyITP/Programming-A-Z), [Blog entry] (http://ckvitp.wordpress.com/programming-a-z/)
+* Jinyi -- 
