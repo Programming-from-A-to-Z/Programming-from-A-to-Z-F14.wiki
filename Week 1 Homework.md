@@ -22,7 +22,7 @@ If you are struggling with something, write about it below and it will help me o
 * Clara -- 
 * Diana -- 
 * Alejandra --
-* Danqing --
+* Danqing -- ["Blog post"](http://www.wangdanqing.com/?p=746)
 * Karen --
 * Moon -- didn't do code, prepared a short presentation.. [link] (http://moonjunghyun.com/work/research/)
 * Karam -- [Bottle Exercise + Idea](http://www.byunnnn.com/paz-000000-the-secret-life-of-pronouns/)
