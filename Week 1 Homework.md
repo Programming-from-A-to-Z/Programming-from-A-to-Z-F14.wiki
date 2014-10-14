@@ -27,7 +27,7 @@ If you are struggling with something, write about it below and it will help me o
 * Moon -- didn't do code, prepared a short presentation.. [link] (http://moonjunghyun.com/work/research/)
 * Karam -- [Bottle Exercise + Idea](http://www.byunnnn.com/paz-000000-the-secret-life-of-pronouns/)
 * Kate --[Bottle Exercise] (http://www.katevisuth.net/category/programming-from-a-z/)
-* Neva -- [Jacque] (https://www.dropbox.com/home/a2z_2014/week1/neva)
+* Neva -- [Jacque] (https://www.dropbox.com/home/a2z_2014/week1/neva) ** [blog] (http://nevaneva.net/2014/09/21/how-honest-is-jacque-prevert/)
 * Qingyuan --
 * Sharang --["Jabberwocky"](http://astrolingus.github.io/Coursework/Jabberwocky.html)
 * Sharon -- ["Parsing with Node"] (http://itp.unoseistres.com/?p=788)
