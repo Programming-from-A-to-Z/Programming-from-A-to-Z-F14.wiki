@@ -28,7 +28,7 @@ If you are struggling with something, write about it below and it will help me o
 * Karam -- [Bottle Exercise + Idea](http://www.byunnnn.com/paz-000000-the-secret-life-of-pronouns/)
 * Kate --[Bottle Exercise] (http://www.katevisuth.net/category/programming-from-a-z/)
 * Neva -- [Jacque] (https://www.dropbox.com/home/a2z_2014/week1/neva) ** [blog] (http://nevaneva.net/2014/09/21/how-honest-is-jacque-prevert/)
-* Qingyuan --
+* Qingyuan --[Bottle Exercise] (http://chenqingyuan.me/itp/a-to-z-bottle-exercise/)
 * Sharang --["Jabberwocky"](http://astrolingus.github.io/Coursework/Jabberwocky.html)
 * Sharon -- ["Parsing with Node"] (http://itp.unoseistres.com/?p=788)
 * Susanne -- ["Robber language"] (http://www.forchheimer.se/susanne/ITP/?cat=16)
