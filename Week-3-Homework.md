@@ -20,7 +20,7 @@ If you are struggling with something, write about it below and it will help me o
 * Ben -- 
 * Billy --
 * Clara -- 
-* Danqing -- 
+* Danqing -- [Post](http://wangdanqing.com/a2z/images.html)
 * Diana -- 
 * Alejandra --
 * Karen --
