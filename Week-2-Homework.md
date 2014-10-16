@@ -31,7 +31,7 @@ If you are struggling with something, write about it below and it will help me o
 * Karam -- [Blog Post](http://www.byunnnn.com/paz-000002-regex-replace-and-shakespeare-part2/) | [Github](https://github.com/crzikrn/A-Z/tree/master/HW2_ShakespeareIt_9_18) | [Site](http://byunnnn.com/a_z/week2/index.html)
 * Kate --
 * Neva -- [dropbox] (https://www.dropbox.com/home/a2z_2014/week2_homework/neva) | [blog] (http://nevaneva.net/2014/09/25/what-you-love-should-put-in-a-poem/)
-* Luna --
+* Luna --[github](https://github.com/LunaChen/a2z/tree/master/InvisibleText-with%20regex)
 * Sharang --["Jabberwocky"](http://astrolingus.github.io/Coursework/Jabberwocky.html)
 * Sharon -- [Blog Post] (http://itp.unoseistres.com/?p=864)
 * Susanne -- [Blog Post] (http://www.forchheimer.se/susanne/ITP/?p=441)
