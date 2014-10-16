@@ -28,6 +28,6 @@ Link below to your final project proposal. It's up to you to best present your i
 * Sharang --
 * Sharon -- [Final Project Proposal](http://itp.unoseistres.com/?p=980) 
 * Susanne -- 
-* Woonyung --
-* Claire --
+* Woonyung --[Final] (http://ckvitp.wordpress.com/programming-a-z/)
+* Claire -- [Final] (http://ckvitp.wordpress.com/programming-a-z/)
 * Sagar --
