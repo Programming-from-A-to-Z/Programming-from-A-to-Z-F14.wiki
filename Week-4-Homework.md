@@ -30,7 +30,7 @@ If you are struggling with something, write about it below and it will help me o
 * Karam -- [Blog](http://www.byunnnn.com/paz-000004-markov-shakespeare-and-the-master-of-a-death/) | [Site](http://www.byunnnn.com/a_z/week4/index.html#) | [GitHub](https://github.com/crzikrn/A-Z/tree/master/HW4_markov_shakes_dialogue)
 * Kate --
 * Neva --
-* Luna --
+* Luna --[github](https://github.com/LunaChen/a2z/tree/master/markov_inlab_members)
 * Sharang --
 * Sharon --[Blog](http://itp.unoseistres.com/?p=960) <==I need to research a RITA like library for Spanish and English languages 
 * Susanne -- 
