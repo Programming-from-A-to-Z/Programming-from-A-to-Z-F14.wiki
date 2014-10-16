@@ -13,7 +13,7 @@ Link below to your final project proposal. It's up to you to best present your i
 
 ## Add Your Proposal
 * Your Name -- [your work](http://linktoyourwork.com) -- any comments about your work
-* Ben -- 
+* Ben -- [Limerick Generator](http://cargocollective.com/bengullard/Limerick-Generator) -- A program turns obituaries and turns them into limericks.
 * Billy --
 * Clara -- 
 * Danqing -- 
