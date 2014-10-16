@@ -16,7 +16,7 @@ Link below to your final project proposal. It's up to you to best present your i
 * Ben -- [Limerick Generator](http://cargocollective.com/bengullard/Limerick-Generator) -- A program turns obituaries and turns them into limericks.
 * Billy --
 * Clara -- 
-* Danqing -- 
+* Danqing, Jinyi -- [Final Project Proposal](http://www.wangdanqing.com/?p=750)
 * Diana -- 
 * Alejandra --
 * Karen --
@@ -30,5 +30,4 @@ Link below to your final project proposal. It's up to you to best present your i
 * Susanne -- 
 * Woonyung --
 * Claire --
-* Jinyi --
 * Sagar --
