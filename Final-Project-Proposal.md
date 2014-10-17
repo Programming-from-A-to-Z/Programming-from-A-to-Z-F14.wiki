@@ -28,7 +28,7 @@ Link below to your final project proposal. It's up to you to best present your i
 * Luna --
 * Sharang --
 * Sharon -- [Final Project Proposal](http://itp.unoseistres.com/?p=980) 
-* Susanne -- [Final project idea] (www.forchheimer.se/susanne/ITP/?p=474)
+* Susanne -- [Final project idea] (http://forchheimer.se/susanne/ITP/?p=474)
 * Woonyung --[Final] (http://ckvitp.wordpress.com/programming-a-z/)
 * Claire -- [Final] (http://ckvitp.wordpress.com/programming-a-z/)
 * Sagar --
