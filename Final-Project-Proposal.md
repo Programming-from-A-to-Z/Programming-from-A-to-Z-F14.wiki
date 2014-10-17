@@ -22,7 +22,7 @@ Link below to your final project proposal. It's up to you to best present your i
 * Diana -- 
 * Karen --
 * Moon --
-* Karam -- 
+* Karam -- [     ](http://www.byunnnn.com/paz-000005-imagine-the-word-its-depth-and-its-girth/) 
 * Kate --
 * Neva --
 * Luna --
