@@ -25,7 +25,7 @@ Link below to your final project proposal. It's up to you to best present your i
 * Karam -- [   `   ](http://www.byunnnn.com/paz-000005-imagine-the-word-its-depth-and-its-girth/) 
 * Kate --
 * Neva --
-* Luna --
+* Luna -- [Final Project Proposal](http://chenqingyuan.me/itp/a2z-final-proposal/)
 * Sharang --
 * Sharon -- [Final Project Proposal](http://itp.unoseistres.com/?p=980) 
 * Susanne -- [Final project idea] (http://forchheimer.se/susanne/ITP/?p=474)
