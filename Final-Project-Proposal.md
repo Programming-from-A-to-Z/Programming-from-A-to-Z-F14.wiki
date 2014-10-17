@@ -18,7 +18,8 @@ Link below to your final project proposal. It's up to you to best present your i
 * Clara -- 
 * Danqing, Jinyi -- [Final Project Proposal](http://www.wangdanqing.com/?p=750)
 * Diana -- 
-* Alejandra --
+* Alejandra --[Final](http://www.dimelsamedina.com/ITPBlog/programming-a-to-z-what-did-you-said/)
+* Diana -- 
 * Karen --
 * Moon --
 * Karam -- 
