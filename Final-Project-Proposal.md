@@ -17,7 +17,7 @@ Link below to your final project proposal. It's up to you to best present your i
 * Billy --
 * Clara -- 
 * Danqing, Jinyi -- [Final Project Proposal](http://www.wangdanqing.com/?p=750)
-* Diana and Neva -- (https://docs.google.com/presentation/d/1ls2vxvTq5VAIU8RHt7fGb26SbZ_TXjnvzOzmzyu760k/edit#slide=id.g49291fb36_21) 
+* Diana and Neva -- [Project Proposal] (https://docs.google.com/presentation/d/1ls2vxvTq5VAIU8RHt7fGb26SbZ_TXjnvzOzmzyu760k/edit#slide=id.g49291fb36_21) 
 * Alejandra --[Final](http://www.dimelsamedina.com/ITPBlog/programming-a-to-z-what-did-you-said/)
 * Diana -- 
 * Karen --
