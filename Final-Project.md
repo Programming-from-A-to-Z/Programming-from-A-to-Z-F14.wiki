@@ -1,6 +1,6 @@
 Your final project is a two week assignment.
 
-### Final project presentations will be Thursday, Oct 30 from 12:30 - 3:00 PM in the conference room! 
+### Final project presentations are Thursday, Oct 30 from 12:30 - 3:00 PM in the conference room! 
 (Note this is not a normal class time.  Please let me know if you cannot make it for any reason.)
 
 The final project should be a creative project that builds off of or is inspired by the concepts we've covered this semester. You should feel free to think non-traditionally, final projects do not need to be screen-based or even involve programming. You don't need to use p5.js. You don't need to use JS either. You may work together.
