@@ -21,7 +21,7 @@ If you are struggling with something, write about it below and it will help me o
 * Billy -- [blog] (http://ddaanngg.com/category/itp-nyu/programming-from-a-to-z/)
 * Clara -- 
 * Diana -- 
-* Alejandra --
+* Alejandra --[blog] (http://www.dimelsamedina.com/ITPBlog/programming-a-to-z-what-did-you-said/)
 * Danqing -- [Blog post](http://www.wangdanqing.com/?p=746)
 * Karen --
 * Moon -- didn't do code, prepared a short presentation.. [link] (http://moonjunghyun.com/work/research/)
