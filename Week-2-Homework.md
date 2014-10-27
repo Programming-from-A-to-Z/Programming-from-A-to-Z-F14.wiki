@@ -25,7 +25,7 @@ If you are struggling with something, write about it below and it will help me o
 * Clara -- 
 * Danqing -- [Blog Post] (http://www.wangdanqing.com/?p=680)
 * Diana -- 
-* Alejandra --
+* Alejandra --[blog] (http://www.dimelsamedina.com/ITPBlog/programming-a-to-z-what-did-you-said/)
 * Karen --
 * Moon --
 * Karam -- [Blog Post](http://www.byunnnn.com/paz-000002-regex-replace-and-shakespeare-part2/) | [Github](https://github.com/crzikrn/A-Z/tree/master/HW2_ShakespeareIt_9_18) | [Site](http://byunnnn.com/a_z/week2/index.html)
