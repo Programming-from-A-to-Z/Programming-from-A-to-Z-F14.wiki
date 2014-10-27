@@ -22,7 +22,7 @@ If you are struggling with something, write about it below and it will help me o
 * Clara -- 
 * Danqing -- [Post](http://wangdanqing.com/a2z/text.html)
 * Diana -- 
-* Alejandra --
+* Alejandra --[blog] (http://www.dimelsamedina.com/ITPBlog/programming-a-to-z-what-did-you-said/)
 * Karen --
 * Moon --
 * Karam -- [Site](http://byunnnn.com/a_z/week3/index.html) | [Blog](http://www.byunnnn.com/paz-000003-concordance-of-words-between-2-30-appearances-from-hamlet/) | [GitHub](https://github.com/crzikrn/A-Z/tree/master/HW3_ConcordanceGraph_Hamlet_1003)
