@@ -15,7 +15,7 @@ Link below to documentation of your work or the work itself (assuming it runs on
 * 12:42: Susanne -- 
 * 12:49: Danqing, Jinyi -- 
 * 12:56: Diana, Neva -- 
-* 1:03: Luna --
+* 1:03: Sagar --
 * 1:10: Billy --
 * 1:17: Sharang --
 * 1:24: Moon --
@@ -27,7 +27,7 @@ BREAK
 * 2:07: Karam -- 
 * 2:14: Ben -- 
 * 2:21: Sharon -- 
-* 2:28: Sagar --
+* 2:28: Luna --
 * 2:35: Kate --
 * 2:42: Woonyung, Claire -- 
 
