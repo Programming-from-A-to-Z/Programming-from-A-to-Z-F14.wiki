@@ -11,22 +11,24 @@ Link below to documentation of your work or the work itself (assuming it runs on
 
 ## Add Your Project
 * Your Name -- [your work](http://linktoyourwork.com) -- any comments about your work
-* Ben -- 
-* Billy --
-* Clara -- 
-* Danqing, Jinyi -- 
-* Diana and Neva -- 
-* Alejandra --
-* Diana -- 
-* Karen --
-* Moon --
-* Karam -- 
-* Kate --
-* Neva --
-* Luna --
-* Sharang --
-* Sharon -- 
-* Susanne -- 
-* Woonyung --
-* Claire -- 
-* Sagar --
+* 12:35: Karen --
+* 12:42: Susanne -- 
+* 12:49: Danqing, Jinyi -- 
+* 12:56: Diana, Neva -- 
+* 1:03: Luna --
+* 1:10: Billy --
+* 1:17: Sharang --
+* 1:24: Moon --
+* 1:32: Alejandra --
+
+BREAK
+
+* 2:00: Clara -- 
+* 2:07: Karam -- 
+* 2:14: Ben -- 
+* 2:21: Sharon -- 
+* 2:28: Sagar --
+* 2:35: Kate --
+* 2:42: Woonyung, Claire -- 
+
+* 2:50 - 3:00pm: Course Evals
