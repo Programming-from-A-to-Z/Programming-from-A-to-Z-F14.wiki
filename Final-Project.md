@@ -31,4 +31,4 @@ BREAK
 * 2:35: Kate --
 * 2:42: Woonyung, Claire -- 
 
-* 2:50 - 3:00pm: Course Evals
+2:50: 10 minutes for Course Evals
