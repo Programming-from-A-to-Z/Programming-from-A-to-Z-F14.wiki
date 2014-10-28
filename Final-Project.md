@@ -13,13 +13,14 @@ Link below to documentation of your work or the work itself (assuming it runs on
 * Your Name -- [your work](http://linktoyourwork.com) -- any comments about your work
 * 12:35: Karen --
 * 12:42: Susanne -- 
-* 12:49: Danqing, Jinyi -- 
-* 12:56: Diana, Neva -- 
-* 1:03: Sagar --
-* 1:10: Billy --
-* 1:17: Sharang --
-* 1:24: Moon --
-* 1:32: Alejandra --
+* 12:49: Danqing --
+* 12:56: Jinyi -- 
+* 1:03: Diana, Neva -- 
+* 1:10: Sagar --
+* 1:17: Billy --
+* 1:24: Sharang --
+* 1:32: Moon --
+* 1:39: Alejandra --
 
 BREAK
 
