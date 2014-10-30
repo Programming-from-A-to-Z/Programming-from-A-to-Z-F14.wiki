@@ -24,7 +24,7 @@ If you are struggling with something, write about it below and it will help me o
 * Diana -- 
 * Alejandra --[blog] (http://www.dimelsamedina.com/ITPBlog/programming-a-to-z-what-did-you-said/)
 * Karen --
-* Moon --
+* Moon -- [link] (http://moonjunghyun.com/itp/a2z/03/)
 * Karam -- [Site](http://byunnnn.com/a_z/week3/index.html) | [Blog](http://www.byunnnn.com/paz-000003-concordance-of-words-between-2-30-appearances-from-hamlet/) | [GitHub](https://github.com/crzikrn/A-Z/tree/master/HW3_ConcordanceGraph_Hamlet_1003)
 * Kate --
 * Neva --
