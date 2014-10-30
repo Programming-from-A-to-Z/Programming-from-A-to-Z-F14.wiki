@@ -13,7 +13,7 @@ Link below to documentation of your work or the work itself (assuming it runs on
 * Your Name -- [your work](http://linktoyourwork.com) -- any comments about your work
 * 12:35: Karen --
 * 12:42: Susanne -- 
-* 12:49: Danqing --
+* 12:49: Danqing --[Word Cloud](http://www.wangdanqing.com/?p=791)
 * 12:56: Jinyi -- 
 * 1:03: Diana, Neva -- 
 * 1:10: Sagar --
