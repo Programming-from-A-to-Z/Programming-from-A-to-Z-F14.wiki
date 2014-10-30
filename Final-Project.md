@@ -25,7 +25,7 @@ Link below to documentation of your work or the work itself (assuming it runs on
 BREAK
 
 * 2:00: Clara -- 
-* 2:07: Karam -- [Shakespear Bot] (https://twitter.com/Shakespearbot)
+* 2:07: Karam -- [Shakespear Bot] (https://twitter.com/Shakespearbot) | [Blog](http://www.byunnnn.com/paz-000006-the-oh-so-redundant-shakespearbot/)
 * 2:14: Ben -- [Limerick Obituaries] (http://www.bengullard.com/limerick/)
 * 2:21: Sharon -- 
 * 2:28: Luna --
