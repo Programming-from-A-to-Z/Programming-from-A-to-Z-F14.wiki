@@ -16,7 +16,7 @@ Link below to documentation of your work or the work itself (assuming it runs on
 * 12:49: Danqing --[Word Cloud](http://www.wangdanqing.com/?p=791)
 * 12:56: Jinyi -- 
 * 1:03: Diana, Neva -- 
-* 1:10: Sagar --
+* 1:10: Sagar, Clara --
 * 1:17: Billy --
 * 1:24: Sharang --
 * 1:32: Moon --
@@ -24,12 +24,11 @@ Link below to documentation of your work or the work itself (assuming it runs on
 
 BREAK
 
-* 2:00: Clara -- 
-* 2:07: Karam -- [Shakespear Bot] (https://twitter.com/Shakespearbot) | [Blog](http://www.byunnnn.com/paz-000006-the-oh-so-redundant-shakespearbot/)
-* 2:14: Ben -- [Limerick Obituaries] (http://www.bengullard.com/limerick/)
-* 2:21: Sharon -- [Fidel Castro] (http://unoseistres.com/AZ/concord.html)
-* 2:28: Luna --
-* 2:35: Kate --
-* 2:42: Woonyung, Claire -- 
+* 2:00: Karam -- [Shakespear Bot] (https://twitter.com/Shakespearbot) | [Blog](http://www.byunnnn.com/paz-000006-the-oh-so-redundant-shakespearbot/) -- 
+* 2:07: Ben -- [Limerick Obituaries] (http://www.bengullard.com/limerick/)
+* 2:14: Sharon -- [Fidel Castro] (http://unoseistres.com/AZ/concord.html)
+* 2:21: Luna --
+* 2:28: Kate --
+* 2:35: Woonyung, Claire -- 
 
 2:50: 10 minutes for Course Evals
