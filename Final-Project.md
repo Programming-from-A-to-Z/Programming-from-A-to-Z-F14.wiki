@@ -29,6 +29,6 @@ BREAK
 * 2:14: Sharon -- [Fidel Castro] (http://unoseistres.com/AZ/concord.html)
 * 2:21: Luna --
 * 2:28: Kate --
-* 2:35: Woonyung, Claire -- 
+* 2:35: Woonyung, Claire -- [Crowd Ranked Psychopathy Test] (http://www.woonyungchoi.com/itpblog/?p=910)
 
 2:50: 10 minutes for Course Evals
