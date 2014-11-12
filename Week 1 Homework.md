@@ -24,7 +24,7 @@ If you are struggling with something, write about it below and it will help me o
 * Alejandra --[blog] (http://www.dimelsamedina.com/ITPBlog/programming-a-to-z-what-did-you-said/)
 * Danqing -- [Blog post](http://www.wangdanqing.com/?p=746)
 * Karen --
-* Moon -- didn't do code, prepared a short presentation.. [link] (http://moonjunghyun.com/work/research/)
+* Moon -- didn't do code, prepared a short presentation.. [link] (http://moqn.net/work/research/)
 * Karam -- [Bottle Exercise + Idea](http://www.byunnnn.com/paz-000000-the-secret-life-of-pronouns/)
 * Kate --[Bottle Exercise] (http://www.katevisuth.net/category/programming-from-a-z/)
 * Neva -- [Jacque] (https://www.dropbox.com/home/a2z_2014/week1/neva) ** [blog] (http://nevaneva.net/2014/09/21/how-honest-is-jacque-prevert/)
