@@ -21,7 +21,7 @@ Link below to your final project proposal. It's up to you to best present your i
 * Alejandra --[Final](http://www.dimelsamedina.com/ITPBlog/programming-a-to-z-what-did-you-said/)
 * Diana -- 
 * Karen --
-* Moon -- [Final Project Proposal](http://moonjunghyun.com/work/research/)
+* Moon -- [Final Project Proposal](http://moqn.net/work/research/)
 * Karam -- [   `   ](http://www.byunnnn.com/paz-000005-imagine-the-word-its-depth-and-its-girth/) 
 * Kate --
 * Neva --
