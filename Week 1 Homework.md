@@ -19,7 +19,7 @@ If you are struggling with something, write about it below and it will help me o
 * Your Name -- [your work](http://linktoyourwork.com) -- any comments about your work
 * Ben -- 
 * Billy -- [blog] (http://ddaanngg.com/category/itp-nyu/programming-from-a-to-z/)
-* Clara -- 
+* Clara -- [Triangles] (http://www.csantamariav.com/word-triangles/) 
 * Diana -- 
 * Alejandra --[blog] (http://www.dimelsamedina.com/ITPBlog/programming-a-to-z-what-did-you-said/)
 * Danqing -- [Blog post](http://www.wangdanqing.com/?p=746)
