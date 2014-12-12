@@ -14,7 +14,7 @@ Link below to documentation of your work or the work itself (assuming it runs on
 * 12:35: Karen --
 * 12:42: Susanne -- [Song title cloud](http://www.forchheimer.se/susanne/ITP/?cat=16)
 * 12:49: Danqing --[Word Cloud](http://www.wangdanqing.com/?p=791)
-* 12:56: Jinyi -- 
+* 12:56: Jinyi -- [Dataway map](http://www.ginnyfu.com/?p=163)
 * 1:03: Diana, Neva -- [shout-out] (http://nevaneva.net/category/itp/a-to-z/)
 * 1:10: Sagar, Clara --
 * 1:17: Billy --
