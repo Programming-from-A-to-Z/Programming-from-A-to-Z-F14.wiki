@@ -20,7 +20,7 @@ Link below to documentation of your work or the work itself (assuming it runs on
 * 1:17: Billy --
 * 1:24: Sharang -- [Love Poems](http://sharangbiswas.wordpress.com/category/programming-a-z-courseowork/)
 * 1:32: Moon -- [Words] (http://moqn.net/itp/a2z/final/)
-* 1:39: Alejandra --
+* 1:39: Alejandra --[Final] (http://www.dimelsamedina.com/ITPBlog/programming-a-to-z-what-did-you-said/)
 
 BREAK
 
