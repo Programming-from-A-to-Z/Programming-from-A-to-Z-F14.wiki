@@ -11,7 +11,7 @@ Link below to documentation of your work or the work itself (assuming it runs on
 
 ## Add Your Project
 * Your Name -- [your work](http://linktoyourwork.com) -- any comments about your work
-* 12:35: Karen --
+* 12:35: Karen -- [Yoda Newz](http://yodanewz.karenlabs.com)
 * 12:42: Susanne -- [Song title cloud](http://www.forchheimer.se/susanne/ITP/?cat=16)
 * 12:49: Danqing --[Word Cloud](http://www.wangdanqing.com/?p=791)
 * 12:56: Jinyi -- [Dataway map](http://www.ginnyfu.com/?p=163)
